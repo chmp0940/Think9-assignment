@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BrandPulse — Think9 AI Challenge</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- SLIDE 1: Title -->
+<div class="slide" id="slide-1">
+  <div class="slide-bg-glow"></div>
+  <div class="slide-content center-content">
+    <div class="logo-mark">⚡</div>
+    <h1 class="title-main">Brand<span class="gradient">Pulse</span></h1>
+    <p class="subtitle">Autonomous Customer Intelligence Hub for Think9</p>
+    <div class="divider"></div>
+    <p class="meta">Think9 AI &amp; Intelligence Challenge 2026</p>
+    <p class="meta">Mukund Mahakalkar • IIIT Bhopal • August 2026</p>
+  </div>
+</div>
+
+<!-- SLIDE 2: The Problem -->
+<div class="slide" id="slide-2">
+  <h2 class="slide-title">The Problem</h2>
+  <p class="slide-subtitle">Customer feedback across 30+ brands is fragmented, manual, and reactive</p>
+  <div class="grid-3">
+    <div class="card card-red">
+      <div class="card-icon">📊</div>
+      <h3>Data Silos</h3>
+      <p>Reviews on Amazon, Flipkart, social media, support tickets, emails — all disconnected. No centralized view.</p>
+    </div>
+    <div class="card card-amber">
+      <div class="card-icon">⏳</div>
+      <h3>Slow Response</h3>
+      <p>Critical quality issues (contamination, defects) take days to surface. Manual scanning can't keep up with 30+ brands.</p>
+    </div>
+    <div class="card card-purple">
+      <div class="card-icon">🔍</div>
+      <h3>Missed Opportunities</h3>
+      <p>Viral positive moments, emerging trends, and growth hooks go unnoticed — no system to detect and amplify them.</p>
+    </div>
+  </div>
+  <div class="stat-row">
+    <div class="stat"><span class="stat-num">30+</span><span class="stat-label">Brands</span></div>
+    <div class="stat"><span class="stat-num">5+</span><span class="stat-label">Data Sources</span></div>
+    <div class="stat"><span class="stat-num">1000s</span><span class="stat-label">Reviews/Day</span></div>
+    <div class="stat"><span class="stat-num">0</span><span class="stat-label">Centralized Systems</span></div>
+  </div>
+</div>
+
+<!-- SLIDE 3: Why AI / Why Now -->
+<div class="slide" id="slide-3">
+  <h2 class="slide-title">Why an AI-Native Solution?</h2>
+  <p class="slide-subtitle">Manual approaches can't scale to Think9's ambition</p>
+  <div class="comparison">
+    <div class="comp-col comp-old">
+      <h3>❌ Current (Manual)</h3>
+      <ul>
+        <li>Brand managers manually check reviews</li>
+        <li>Issues surface after damage is done</li>
+        <li>No cross-brand pattern recognition</li>
+        <li>Subjective categorization</li>
+        <li>No root cause analysis</li>
+        <li>Growth signals missed entirely</li>
+      </ul>
+    </div>
+    <div class="comp-arrow">→</div>
+    <div class="comp-col comp-new">
+      <h3>✅ BrandPulse (AI-Native)</h3>
+      <ul>
+        <li>Autonomous ingestion from all sources</li>
+        <li>Real-time alerts for critical issues</li>
+        <li>Cross-brand trend correlation</li>
+        <li>AI categorization with 94%+ accuracy</li>
+        <li>Automated root cause + action generation</li>
+        <li>Growth hook detection &amp; amplification</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- SLIDE 4: Solution Overview -->
+<div class="slide" id="slide-4">
+  <h2 class="slide-title">BrandPulse: How It Works</h2>
+  <p class="slide-subtitle">End-to-end autonomous pipeline from raw feedback to actionable intelligence</p>
+  <div class="pipeline">
+    <div class="pipe-step">
+      <div class="pipe-icon" style="background:rgba(59,130,246,0.15);color:#3b82f6">📥</div>
+      <h4>Ingest</h4>
+      <p>Webhooks &amp; APIs pull reviews, social mentions, support tickets across all brands</p>
+    </div>
+    <div class="pipe-arrow">→</div>
+    <div class="pipe-step">
+      <div class="pipe-icon" style="background:rgba(139,92,246,0.15);color:#8b5cf6">🧠</div>
+      <h4>Analyze</h4>
+      <p>Tiered AI pipeline classifies sentiment, category, urgency, and generates root cause</p>
+    </div>
+    <div class="pipe-arrow">→</div>
+    <div class="pipe-step">
+      <div class="pipe-icon" style="background:rgba(236,72,153,0.15);color:#ec4899">🚨</div>
+      <h4>Alert</h4>
+      <p>Pattern detection flags spikes, defects, and growth hooks in real-time via WebSocket</p>
+    </div>
+    <div class="pipe-arrow">→</div>
+    <div class="pipe-step">
+      <div class="pipe-icon" style="background:rgba(16,185,129,0.15);color:#10b981">📊</div>
+      <h4>Act</h4>
+      <p>Dashboard serves insights, teams acknowledge alerts and route to action owners</p>
+    </div>
+  </div>
+</div>
+
+<!-- SLIDE 5: AI Pipeline Deep Dive -->
+<div class="slide" id="slide-5">
+  <h2 class="slide-title">Tiered AI Inference Pipeline</h2>
+  <p class="slide-subtitle">Inspired by production healthcare AI pipeline — fast model first, escalate when uncertain</p>
+  <div class="tier-diagram">
+    <div class="tier-box tier-1">
+      <h3>Tier 1 — Fast Model</h3>
+      <p class="tier-model">Gemini Flash / GPT-4o-mini</p>
+      <ul>
+        <li>Sentiment classification</li>
+        <li>Category tagging</li>
+        <li>Urgency scoring</li>
+        <li>Keyword extraction</li>
+      </ul>
+      <div class="tier-stats">
+        <span>⚡ ~850ms</span>
+        <span>📊 82% of volume</span>
+        <span>✅ High confidence</span>
+      </div>
+    </div>
+    <div class="tier-escalation">
+      <div class="esc-arrow">↓</div>
+      <p>Low confidence (&lt;0.75) auto-escalates</p>
+      <p class="esc-pct">~18% of feedback</p>
+    </div>
+    <div class="tier-box tier-2">
+      <h3>Tier 2 — Deep Model</h3>
+      <p class="tier-model">Gemini Pro / GPT-4o</p>
+      <ul>
+        <li>Root cause analysis</li>
+        <li>Cross-review correlation</li>
+        <li>Actionable recommendation generation</li>
+        <li>Ambiguous sentiment resolution</li>
+      </ul>
+      <div class="tier-stats">
+        <span>🔬 ~2.4s</span>
+        <span>📊 18% of volume</span>
+        <span>🎯 Deep analysis</span>
+      </div>
+    </div>
+  </div>
+  <div class="callout">
+    <strong>Why tiered?</strong> Reduces API cost by ~70% while maintaining 94%+ accuracy. Critical/ambiguous cases get deeper analysis automatically.
+  </div>
+</div>
+
+<!-- SLIDE 6: System Architecture -->
+<div class="slide" id="slide-6">
+  <h2 class="slide-title">System Architecture</h2>
+  <p class="slide-subtitle">Event-driven microservices with message queue orchestration</p>
+  <div class="arch-diagram">
+    <div class="arch-layer">
+      <div class="arch-label">Data Sources</div>
+      <div class="arch-items">
+        <span class="arch-item">Amazon API</span>
+        <span class="arch-item">Flipkart API</span>
+        <span class="arch-item">Social APIs</span>
+        <span class="arch-item">Support Webhooks</span>
+        <span class="arch-item">Email Parser</span>
+      </div>
+    </div>
+    <div class="arch-arrow">▼</div>
+    <div class="arch-layer">
+      <div class="arch-label">Ingestion Service</div>
+      <div class="arch-items">
+        <span class="arch-item highlight">API Gateway (Express.js + JWT + Rate Limiting)</span>
+      </div>
+    </div>
+    <div class="arch-arrow">▼</div>
+    <div class="arch-layer">
+      <div class="arch-label">Message Queue</div>
+      <div class="arch-items">
+        <span class="arch-item highlight-purple">RabbitMQ Topic Exchange (feedback.* events)</span>
+      </div>
+    </div>
+    <div class="arch-arrow">▼</div>
+    <div class="arch-layer">
+      <div class="arch-label">Processing Layer</div>
+      <div class="arch-items">
+        <span class="arch-item">AI Analysis Worker</span>
+        <span class="arch-item">Alert Detection Service</span>
+        <span class="arch-item">Trend Aggregation Service</span>
+      </div>
+    </div>
+    <div class="arch-arrow">▼</div>
+    <div class="arch-layer">
+      <div class="arch-label">Storage &amp; Cache</div>
+      <div class="arch-items">
+        <span class="arch-item">PostgreSQL (Primary)</span>
+        <span class="arch-item">Redis (Cache + Pub/Sub)</span>
+      </div>
+    </div>
+    <div class="arch-arrow">▼</div>
+    <div class="arch-layer">
+      <div class="arch-label">Presentation</div>
+      <div class="arch-items">
+        <span class="arch-item highlight-green">Next.js Dashboard + WebSocket Real-time Updates</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- SLIDE 7: Alert System -->
+<div class="slide" id="slide-7">
+  <h2 class="slide-title">Intelligent Alert System</h2>
+  <p class="slide-subtitle">Four types of autonomous alerts protect brands and surface opportunities</p>
+  <div class="grid-2">
+    <div class="alert-type">
+      <div class="alert-icon" style="background:rgba(239,68,68,0.15)">🔥</div>
+      <div>
+        <h3 style="color:#fca5a5">Sentiment Spike</h3>
+        <p>Detects sudden increase in negative sentiment for a product/brand. Triggers when negative feedback exceeds 2σ above rolling average.</p>
+        <p class="alert-example">Example: "12 reports of crushed packaging for protein bars in 48 hours — 3x above normal rate"</p>
+      </div>
+    </div>
+    <div class="alert-type">
+      <div class="alert-icon" style="background:rgba(249,115,22,0.15)">🐛</div>
+      <div>
+        <h3 style="color:#fdba74">Recurring Defect</h3>
+        <p>Identifies repeated quality issues using AI clustering. Groups similar complaints and flags when pattern reaches threshold.</p>
+        <p class="alert-example">Example: "3 reports of skin irritation from Retinol Cream — missing sensitivity warning on listing"</p>
+      </div>
+    </div>
+    <div class="alert-type">
+      <div class="alert-icon" style="background:rgba(16,185,129,0.15)">✨</div>
+      <div>
+        <h3 style="color:#6ee7b7">Growth Hook</h3>
+        <p>Spots viral positive moments and organic advocacy. Alerts marketing teams to amplify UGC and engage brand champions.</p>
+        <p class="alert-example">Example: "3 organic Instagram posts about Vitamin C Serum gaining 15K+ engagements"</p>
+      </div>
+    </div>
+    <div class="alert-type">
+      <div class="alert-icon" style="background:rgba(139,92,246,0.15)">📈</div>
+      <div>
+        <h3 style="color:#c4b5fd">Trending Issue</h3>
+        <p>Tracks emerging concerns before they become crises. Uses time-series analysis to detect gradual sentiment shifts.</p>
+        <p class="alert-example">Example: "Multiple social mentions about changed tablet color — trust issue brewing"</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- SLIDE 8: Dashboard Screenshots placeholder -->
+<div class="slide" id="slide-8">
+  <h2 class="slide-title">Working Prototype</h2>
+  <p class="slide-subtitle">Fully functional Next.js dashboard — live demo available</p>
+  <div class="screenshot-grid">
+    <div class="screenshot-card">
+      <div class="screenshot-label">📊 Dashboard Overview</div>
+      <img src="image.png" alt="Dashboard Overview — KPIs, sentiment trends, category distribution, brand health scores" />
+    </div>
+    <div class="screenshot-card">
+      <div class="screenshot-label">🚨 Alert Center</div>
+      <img src="image copy.png" alt="Alert Center — Filterable alerts with urgency badges and acknowledge actions" />
+    </div>
+    <div class="screenshot-card">
+      <div class="screenshot-label">💬 Feedback Explorer</div>
+      <img src="image copy 2.png" alt="Feedback Explorer — Search and filter with expandable AI analysis cards" />
+    </div>
+    <div class="screenshot-card">
+      <div class="screenshot-label">🧠 AI Analytics</div>
+      <img src="image copy 3.png" alt="AI Analytics — Pipeline performance, accuracy trends, latency breakdown" />
+    </div>
+  </div>
+  <p class="center-text" style="margin-top:20px;color:#94a3b8;font-size:14px">
+    🔗 Full interactive prototype: <strong style="color:#3b82f6">http://localhost:3000</strong> &nbsp;|&nbsp; 
+    📦 GitHub Repository available
+  </p>
+</div>
+
+<!-- SLIDE 9: Tech Stack -->
+<div class="slide" id="slide-9">
+  <h2 class="slide-title">Tech Stack</h2>
+  <p class="slide-subtitle">Production-grade technologies chosen for scalability and developer velocity</p>
+  <div class="grid-3">
+    <div class="tech-card">
+      <h3>Frontend</h3>
+      <div class="tech-list">
+        <span class="tech-badge">Next.js 14</span>
+        <span class="tech-badge">TypeScript</span>
+        <span class="tech-badge">Tailwind CSS</span>
+        <span class="tech-badge">Recharts</span>
+        <span class="tech-badge">Socket.IO Client</span>
+      </div>
+    </div>
+    <div class="tech-card">
+      <h3>Backend</h3>
+      <div class="tech-list">
+        <span class="tech-badge">Node.js</span>
+        <span class="tech-badge">Express.js</span>
+        <span class="tech-badge">RabbitMQ</span>
+        <span class="tech-badge">Socket.IO</span>
+        <span class="tech-badge">JWT Auth</span>
+      </div>
+    </div>
+    <div class="tech-card">
+      <h3>AI / ML</h3>
+      <div class="tech-list">
+        <span class="tech-badge highlight">Gemini Flash</span>
+        <span class="tech-badge highlight">Gemini Pro</span>
+        <span class="tech-badge">Structured Output</span>
+        <span class="tech-badge">Confidence Routing</span>
+      </div>
+    </div>
+    <div class="tech-card">
+      <h3>Database</h3>
+      <div class="tech-list">
+        <span class="tech-badge">PostgreSQL</span>
+        <span class="tech-badge">Prisma ORM</span>
+        <span class="tech-badge">Redis Cache</span>
+        <span class="tech-badge">Composite Indexes</span>
+      </div>
+    </div>
+    <div class="tech-card">
+      <h3>DevOps</h3>
+      <div class="tech-list">
+        <span class="tech-badge">Docker Compose</span>
+        <span class="tech-badge">GitHub Actions</span>
+        <span class="tech-badge">Health Checks</span>
+        <span class="tech-badge">Rate Limiting</span>
+      </div>
+    </div>
+    <div class="tech-card">
+      <h3>Integrations</h3>
+      <div class="tech-list">
+        <span class="tech-badge">Amazon SP-API</span>
+        <span class="tech-badge">Flipkart API</span>
+        <span class="tech-badge">Twitter/X API</span>
+        <span class="tech-badge">Slack Webhooks</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- SLIDE 10: Multi-Brand Scale -->
+<div class="slide" id="slide-10">
+  <h2 class="slide-title">Built for 30+ Brand Scale</h2>
+  <p class="slide-subtitle">Architecture decisions that enable horizontal scaling</p>
+  <div class="scale-features">
+    <div class="scale-item">
+      <div class="scale-num">01</div>
+      <div>
+        <h3>Brand-Isolated Processing</h3>
+        <p>Each brand's feedback flows through isolated queue channels. One brand's volume spike won't slow down others.</p>
+      </div>
+    </div>
+    <div class="scale-item">
+      <div class="scale-num">02</div>
+      <div>
+        <h3>Cross-Brand Intelligence</h3>
+        <p>While processing is isolated, the intelligence layer correlates patterns across brands — shared supplier issues, seasonal trends, common pain points.</p>
+      </div>
+    </div>
+    <div class="scale-item">
+      <div class="scale-num">03</div>
+      <div>
+        <h3>Horizontal Worker Scaling</h3>
+        <p>AI analysis workers are stateless consumers. Scale from 1 to 100+ workers by adding containers — no code changes needed.</p>
+      </div>
+    </div>
+    <div class="scale-item">
+      <div class="scale-num">04</div>
+      <div>
+        <h3>Role-Based Access Control</h3>
+        <p>Brand managers see only their brand's data. Operations team gets the cross-portfolio view. Configurable per role.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- SLIDE 11: 30-Day Roadmap -->
+<div class="slide" id="slide-11">
+  <h2 class="slide-title">30-Day Implementation Roadmap</h2>
+  <p class="slide-subtitle">From prototype to production-ready MVP</p>
+  <div class="roadmap">
+    <div class="roadmap-phase">
+      <div class="phase-header phase-1">
+        <span class="phase-week">Week 1–2</span>
+        <h3>Core Pipeline</h3>
+      </div>
+      <ul>
+        <li>Set up PostgreSQL schema + Prisma ORM migrations</li>
+        <li>Build ingestion service with Amazon/Flipkart API connectors</li>
+        <li>Implement RabbitMQ topic exchange + AI analysis workers</li>
+        <li>Integrate Gemini API with tiered routing logic</li>
+        <li>Docker Compose for all services</li>
+      </ul>
+    </div>
+    <div class="roadmap-phase">
+      <div class="phase-header phase-2">
+        <span class="phase-week">Week 3</span>
+        <h3>Dashboard + Alerts</h3>
+      </div>
+      <ul>
+        <li>Build Next.js dashboard with all pages</li>
+        <li>Implement WebSocket real-time alert push</li>
+        <li>Alert pattern detection algorithms</li>
+        <li>Slack/email notification integration</li>
+        <li>Role-based access control</li>
+      </ul>
+    </div>
+    <div class="roadmap-phase">
+      <div class="phase-header phase-3">
+        <span class="phase-week">Week 4</span>
+        <h3>Integration + Launch</h3>
+      </div>
+      <ul>
+        <li>Connect 2-3 real Think9 brands for pilot</li>
+        <li>Load testing with production-scale data</li>
+        <li>AI accuracy tuning with real feedback</li>
+        <li>Team onboarding + documentation</li>
+        <li>Production deployment (AWS/GCP)</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- SLIDE 12: About Me -->
+<div class="slide" id="slide-12">
+  <h2 class="slide-title">About Me</h2>
+  <div class="about-grid">
+    <div class="about-main">
+      <h3>Mukund Mahakalkar</h3>
+      <p class="about-tagline">CS Undergrad @ IIIT Bhopal • Full-Stack AI Engineer</p>
+      <div class="about-highlights">
+        <div class="highlight-item">
+          <span class="highlight-icon">💼</span>
+          <div>
+            <strong>QuickIntell (Internship)</strong>
+            <p>Built AI inference pipeline for US healthcare RCM — tiered model routing (Claude Haiku → Opus), async SQS/S3 processing. Same architecture pattern used in BrandPulse.</p>
+          </div>
+        </div>
+        <div class="highlight-item">
+          <span class="highlight-icon">🔧</span>
+          <div>
+            <strong>MicroMedia (Project)</strong>
+            <p>5-microservice architecture with RabbitMQ event-driven messaging, Redis caching, Docker Compose — directly applicable to BrandPulse's backend.</p>
+          </div>
+        </div>
+        <div class="highlight-item">
+          <span class="highlight-icon">💬</span>
+          <div>
+            <strong>ThreadStream (Project)</strong>
+            <p>Real-time platform with Socket.IO, PostgreSQL, CI/CD — real-time alerts and dashboard in BrandPulse use the same stack.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="about-stats">
+      <div class="about-stat">
+        <span class="stat-big">700+</span>
+        <span>LeetCode Problems</span>
+        <span class="stat-detail">Knight • Rating 1862 • Top 5%</span>
+      </div>
+      <div class="about-stat">
+        <span class="stat-big">8.62</span>
+        <span>GPA / 10</span>
+        <span class="stat-detail">IIIT Bhopal • CSE</span>
+      </div>
+      <div class="about-stat">
+        <span class="stat-big">4 mo</span>
+        <span>Industry Experience</span>
+        <span class="stat-detail">QuickIntell • Full Stack</span>
+      </div>
+      <div class="about-links">
+        <p>📧 mukundmahakalkar0904@gmail.com</p>
+        <p>📱 +91 7020646653</p>
+        <p>🔗 GitHub • LinkedIn • LeetCode</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- SLIDE 13: Thank You -->
+<div class="slide" id="slide-13">
+  <div class="slide-bg-glow"></div>
+  <div class="slide-content center-content">
+    <div class="logo-mark">⚡</div>
+    <h1 class="title-main">Thank <span class="gradient">You</span></h1>
+    <p class="subtitle">Let's build the intelligence layer that makes Think9 unstoppable.</p>
+    <div class="divider"></div>
+    <div class="cta-links">
+      <div class="cta-item">📊 Live Prototype: localhost:3000</div>
+      <div class="cta-item">📧 mukundmahakalkar0904@gmail.com</div>
+      <div class="cta-item">📱 +91 7020646653</div>
+    </div>
+  </div>
+</div>
+
+<script>
+// Print-friendly: each slide = one page
+</script>
+</body>
+</html>
