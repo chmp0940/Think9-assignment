@@ -3,6 +3,9 @@
 > **Think9 AI & Intelligence Challenge 2026**  
 > Submitted by: Mukund Mahakalkar | IIIT Bhopal | August 2026
 
+🔗 **Live Demo**: [think9-assignment.vercel.app](https://think9-assignment.vercel.app/)  
+📦 **GitHub**: [github.com/chmp0940/Think9-assignment](https://github.com/chmp0940/Think9-assignment)
+
 ---
 
 ## 🎯 Problem Statement
@@ -34,8 +37,12 @@ Data Sources → API Gateway → RabbitMQ → AI Workers → PostgreSQL/Redis �
 
 ## 🖥️ Running the Prototype
 
+**Live**: [https://think9-assignment.vercel.app/](https://think9-assignment.vercel.app/)
+
+Or run locally:
 ```bash
-cd brandpulse
+git clone https://github.com/chmp0940/Think9-assignment.git
+cd Think9-assignment
 npm install
 npm run dev
 # Open http://localhost:3000
